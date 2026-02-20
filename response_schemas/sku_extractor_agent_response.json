@@ -1,0 +1,26 @@
+{
+  "agent_name": "SKU Extractor Agent",
+  "agent_id": "6997edc1198ee3dea8b19ae6",
+  "description": "Parses uploaded CSV/Excel file content, identifies SKU and description columns, and returns structured SKU-description pairs to the manager.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "products": [
+      {
+        "sku": "string",
+        "description": "string",
+        "product_name": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "products": [
+      {
+        "sku": "SKU-001",
+        "description": "Wireless Bluetooth headphones with noise cancellation and 30-hour battery life",
+        "product_name": "ProSound Wireless Headphones"
+      }
+    ]
+  }
+}

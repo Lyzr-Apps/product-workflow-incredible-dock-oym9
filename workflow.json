@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Product File Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Product Enhancement Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6997eddcfe0e09a18f842337"
+    },
+    {
+      "id": "sku_extractor_agent",
+      "type": "Agent",
+      "label": "SKU Extractor Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997edc1198ee3dea8b19ae6"
+    },
+    {
+      "id": "description_enhancer_agent",
+      "type": "Agent",
+      "label": "Description Enhancer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997edc1849501fb4267fafa"
+    },
+    {
+      "id": "store_uploader_agent",
+      "type": "Agent",
+      "label": "Store Uploader Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997eddc4f9c11788fc3be1e"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Upload Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "sku_extractor_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "description_enhancer_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "store_uploader_agent"
+    },
+    {
+      "source": "store_uploader_agent",
+      "target": "output_node"
+    }
+  ]
+}

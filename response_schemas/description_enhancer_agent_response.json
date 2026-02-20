@@ -1,0 +1,30 @@
+{
+  "agent_name": "Description Enhancer Agent",
+  "agent_id": "6997edc1849501fb4267fafa",
+  "description": "Rewrites each product description applying tone/style transformation and length adjustment to make listings more compelling and marketplace-ready for Amazon and Flipkart.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "enhanced_products": [
+      {
+        "sku": "string",
+        "original_description": "string",
+        "enhanced_description": "string",
+        "tone": "string",
+        "length": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "enhanced_products": [
+      {
+        "sku": "SKU-001",
+        "original_description": "Wireless Bluetooth headphones with noise cancellation and 30-hour battery life",
+        "enhanced_description": "Experience premium audio freedom with our ProSound Wireless Headphones. Featuring advanced active noise cancellation technology and an impressive 30-hour battery life, these Bluetooth headphones deliver crystal-clear sound whether you're commuting, working, or relaxing.",
+        "tone": "professional",
+        "length": "medium"
+      }
+    ]
+  }
+}

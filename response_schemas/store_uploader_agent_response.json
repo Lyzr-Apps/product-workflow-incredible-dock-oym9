@@ -1,0 +1,34 @@
+{
+  "agent_name": "Store Uploader Agent",
+  "agent_id": "6997eddc4f9c11788fc3be1e",
+  "description": "Takes user-approved enhanced descriptions and uploads them to Amazon Seller Central and Flipkart Seller Hub via their respective APIs. Returns upload status for each SKU per platform.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "upload_results": [
+      {
+        "sku": "string",
+        "product_name": "string",
+        "amazon_status": "string",
+        "flipkart_status": "string",
+        "message": "string"
+      }
+    ],
+    "total_success": "string",
+    "total_failed": "string"
+  },
+  "example_response": {
+    "upload_results": [
+      {
+        "sku": "SKU-001",
+        "product_name": "ProSound Wireless Headphones",
+        "amazon_status": "success",
+        "flipkart_status": "success",
+        "message": "Successfully uploaded enhanced description to both platforms."
+      }
+    ],
+    "total_success": "2",
+    "total_failed": "0"
+  }
+}

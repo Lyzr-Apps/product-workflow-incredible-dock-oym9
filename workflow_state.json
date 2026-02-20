@@ -1,0 +1,53 @@
+{
+  "app_name": "ProductSync",
+  "agents": {
+    "product_enhancement_manager": {
+      "agent_id": "6997eddcfe0e09a18f842337",
+      "name": "Product Enhancement Manager",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6997edc1198ee3dea8b19ae6",
+        "6997edc1849501fb4267fafa"
+      ]
+    },
+    "sku_extractor_agent": {
+      "agent_id": "6997edc1198ee3dea8b19ae6",
+      "name": "SKU Extractor Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "parent_agent": "6997eddcfe0e09a18f842337"
+    },
+    "description_enhancer_agent": {
+      "agent_id": "6997edc1849501fb4267fafa",
+      "name": "Description Enhancer Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "parent_agent": "6997eddcfe0e09a18f842337"
+    },
+    "store_uploader_agent": {
+      "agent_id": "6997eddc4f9c11788fc3be1e",
+      "name": "Store Uploader Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1
+    }
+  },
+  "agent_ids": [
+    "6997eddcfe0e09a18f842337",
+    "6997edc1198ee3dea8b19ae6",
+    "6997edc1849501fb4267fafa",
+    "6997eddc4f9c11788fc3be1e"
+  ]
+}

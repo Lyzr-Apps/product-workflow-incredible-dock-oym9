@@ -1,0 +1,34 @@
+{
+  "agent_name": "Product Enhancement Manager",
+  "agent_id": "6997eddcfe0e09a18f842337",
+  "description": "Coordinates the extraction and enhancement workflow - routes the uploaded file to the SKU Extractor, then passes raw descriptions to the Description Enhancer, and aggregates the final SKU-to-enhanced-description mapping.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "products": [
+      {
+        "sku": "string",
+        "product_name": "string",
+        "original_description": "string",
+        "enhanced_description": "string",
+        "tone": "string",
+        "length": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "products": [
+      {
+        "sku": "SKU-001",
+        "product_name": "ProSound Wireless Headphones",
+        "original_description": "Wireless Bluetooth headphones with noise cancellation and 30-hour battery life",
+        "enhanced_description": "Experience premium audio freedom with our ProSound Wireless Headphones. Featuring advanced active noise cancellation technology and an impressive 30-hour battery life, these Bluetooth headphones deliver crystal-clear sound whether you're commuting, working, or relaxing.",
+        "tone": "professional",
+        "length": "medium"
+      }
+    ],
+    "summary": "Processed 1 product with professional tone and medium length settings."
+  }
+}
